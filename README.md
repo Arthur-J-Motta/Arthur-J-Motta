@@ -7,7 +7,7 @@
 - Ask me about music, beginner programming, and school projects
 - How to reach me: arthurjoaquimmotta3@gmail.com
 - Pronouns: He/Him
-- Fun fact: I love learning new things, but what I enjoy studying the most is languages (I speak Brazilian Portuguese and Standard Portuguese, but I'm also learning the Portuguese from Portugal), Standard English (I'm also learning the "Aussie" English), and Rioplatense (Argentine/Uruguayan) and Standard Spanish/Castilian, and I’m currently learning Serbian and Italian
+- Fun fact: I love learning new things, especially languages! I speak Brazilian Portuguese and Spanish, with a particular interest in Rioplatense Spanish (Argentina and Uruguay). I'm also familiar with European Portuguese and currently learning Australian English, Serbian, Dutch, and Guarani.
 
 ---
 
@@ -17,7 +17,7 @@
 - HTML and CSS
 - SQL databases
 - Git and GitHub
-- Serbian and Italian language
+- Serbian, Dutch, and Guarani language
 - Music theory
 
 ---
