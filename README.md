@@ -1,7 +1,7 @@
 ## Hello everyone, I'm Arthur Motta, an aspiring software developer from Brazil 
 
 - I’m currently working on school projects and playing in my band
-- I’m currently learning JavaScript, SQL, and new languages
+- I’m currently learning JavaScript, SQL, Python, Julia, HTML, CSS, and new languages
 - I’m looking to collaborate on beginner-friendly projects to gain experience
 - I’m looking for help with backend development and open source contribution
 - Ask me about music, beginner programming, and school projects
@@ -14,6 +14,7 @@
 ## Currently Studying
 
 - JavaScript, Julia, Python fundamentals
+- HTML and CSS
 - SQL databases
 - Git and GitHub
 - Serbian and Italian language
@@ -23,7 +24,7 @@
 
 ## Interests
 
-Music • Programming • Languages • Technology • Open Source
+Music • Programming • Languages • Technology • Open Source • Quantum Physics • Mathematics
 
 ---
 
@@ -31,18 +32,31 @@ Music • Programming • Languages • Technology • Open Source
 
 <div align="center">
 
-<img align="center" alt="Arthur-Js" height="40" width="50"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+<img align="center" alt="JavaScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
 
 &nbsp;&nbsp;&nbsp;&nbsp;
 
-<img align="center" alt="Arthur-SQL" height="40" width="50"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<img align="center" alt="Python" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
 
 &nbsp;&nbsp;&nbsp;&nbsp;
 
-<img align="center" alt="Arthur-Git" height="40" width="50"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+<img align="center" alt="Julia" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img align="center" alt="SQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img align="center" alt="HTML5" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img align="center" alt="CSS3" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 
 </div>
 
