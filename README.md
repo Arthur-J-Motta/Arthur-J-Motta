@@ -7,7 +7,7 @@
 - Ask me about music, beginner programming, and school projects
 - How to reach me: arthurjoaquimmotta3@gmail.com
 - Pronouns: He/Him
-- Fun fact: I love learning new things, especially languages! I speak Brazilian Portuguese, English and Spanish, with a particular interest in Rioplatense Spanish (Argentina and Uruguay). I'm also familiar with European Portuguese and currently learning Texas English (accent), Serbian, and Guarani.
+- Fun fact: I love learning new things, especially languages! I speak Brazilian Portuguese, English and Spanish, with a particular interest in Rioplatense Spanish (Argentina and Uruguay). I'm also familiar with European Portuguese and currently learning Texan English, Serbian, and Guarani.
 
 ---
 
@@ -17,7 +17,7 @@
 - HTML and CSS
 - SQL databases
 - Git and GitHub
-- Serbian, and Guarani language
+- Serbian and Guarani languages
 - Music theory
 
 ---
@@ -30,35 +30,16 @@ Music • Programming • Languages • Technology • Open Source • Quantum P
 
 ## Technologies I'm Learning
 
-<div align="center">
-
-<img align="center" alt="JavaScript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="Python" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="Julia" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="SQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="HTML5" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="CSS3" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-
-</div>
+<p align="center">
+  <img alt="Node.js" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img alt="JavaScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img alt="Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img alt="Julia" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg" />
+  <img alt="MySQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+  <img alt="HTML5" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img alt="CSS3" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</p>
 
 ---
 
